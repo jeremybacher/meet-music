@@ -1,6 +1,6 @@
 {
   "name": "meet-music",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "description": "Cola de música compartida dentro de Google Meet. El resto de la reunión escucha sin instalar nada.",
   "author": "Jeremy Bacher",
@@ -23,7 +23,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@types/chrome": "^0.3.7",
