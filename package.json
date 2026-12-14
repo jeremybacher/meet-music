@@ -23,7 +23,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@types/chrome": "^0.3.7",
